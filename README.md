@@ -129,7 +129,7 @@ Messages typed into the app are not stored. Our own collected messages had perso
 ## Authors
 
 Wajeeha Tahir and Tayyaba Aslam, BSCS, University of Sargodha (UOS). Course: Information Security. 
-
+This project is created for educational purposes. Please give proper credit to the original author when using or referencing this work.
 
 
 
