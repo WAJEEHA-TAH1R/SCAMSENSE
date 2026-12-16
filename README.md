@@ -131,5 +131,5 @@ Messages typed into the app are not stored. Our own collected messages had perso
 Wajeeha Tahir and Tayyaba Aslam, BSCS, University of Sargodha (UOS). Course: Information Security. 
 
 
-Add a license here (for example MIT) before making the repository public.
+
 
